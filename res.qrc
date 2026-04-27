@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/1.jpg</file>
+        <file>icon/camera.png</file>
+        <file>icon/original.jpg</file>
+        <file>icon/exit.png</file>
+        <file>icon/help.png</file>
+        <file>icon/max.png</file>
+        <file>icon/max2.png</file>
+        <file>icon/min.png</file>
+        <file>icon/set.png</file>
+        <file>icon/new.png</file>
+        <file>icon/new2.png</file>
+        <file>icon/new3.png</file>
+        <file>icon/sort.png</file>
+    </qresource>
+</RCC>
